@@ -1,0 +1,12 @@
+# PlatformIO
+.pio/
+.vscode/
+.pioenvs/
+.piolibdeps/
+
+# Secrets
+src/config.h
+
+# OS
+.DS_Store
+Thumbs.db
